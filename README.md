@@ -2,9 +2,9 @@
 
 Bienvenue sur le repository **`Data_analytics_sql`** !
 
-Ce projet est la **suite directe** du repository **[Sql-Data-Warehouse](https://github.com/b0deweb/Sql-Data-Warehouse)**. À partir des vues **Gold Layer** (modèle en étoile prêt pour l'analyse) construites dans la première partie, il met en œuvre une démarche complète d'**analyse exploratoire (EDA)**, d'**analyses SQL avancées** et de **reporting métier** pour répondre à des problématiques business concrètes.
+Ce projet est la **suite directe** du repository **[Sql-Data-Warehouse](https://github.com/BadrM0urafiq/Sql-Data-Warehouse)**. À partir des vues **Gold Layer** (modèle en étoile prêt pour l'analyse) construites dans la première partie, il met en œuvre une démarche complète d'**analyse exploratoire (EDA)**, d'**analyses SQL avancées** et de **reporting métier** pour répondre à des problématiques business concrètes.
 
-[![Base de données - Sql-Data-Warehouse](https://img.shields.io/badge/Database-Sql--Data--Warehouse-blue?style=for-the-badge&logo=github)](https://github.com/b0deweb/Sql-Data-Warehouse)
+[![Base de données - Sql-Data-Warehouse](https://img.shields.io/badge/Database-Sql--Data--Warehouse-blue?style=for-the-badge&logo=github)](https://github.com/BadrM0urafiq/Sql-Data-Warehouse)
 
 ---
 
@@ -12,7 +12,7 @@ Ce projet est la **suite directe** du repository **[Sql-Data-Warehouse](https://
 
 Les requêtes de ce repository s'appuient sur la base de données et les vues analytiques de la **Gold Layer** créées dans le premier projet :
 
-👉 **[Accéder au repository Sql-Data-Warehouse](https://github.com/b0deweb/Sql-Data-Warehouse)**
+👉 **[Accéder au repository Sql-Data-Warehouse](https://github.com/BadrM0urafiq/Sql-Data-Warehouse)**
 
 Si tu ne disposes pas encore de la base de données sur ton instance SQL Server, clone et exécute d'abord les scripts de **`Sql-Data-Warehouse`** (couches *Bronze → Silver → Gold*) pour générer l'environnement et les vues nécessaires avant de lancer les analyses ci-dessous.
 
@@ -88,16 +88,16 @@ Ce repository est conçu pour les professionnels, recruteurs et étudiants souha
 - **Conteneurisation** : Docker
 - **Environnement de développement** : VS Code
 - **Langage** : SQL (T-SQL)
-- **Source de données** : Vues **Gold Layer** issues de [Sql-Data-Warehouse](https://github.com/b0deweb/Sql-Data-Warehouse)
+- **Source de données** : Vues **Gold Layer** issues de [Sql-Data-Warehouse](https://github.com/BadrM0urafiq/Sql-Data-Warehouse)
 
 ---
 
 ## 🚀 Mise en place rapide
 
-1. **Déployer la base de données** (si ce n'est pas déjà fait) en suivant les instructions du repository [Sql-Data-Warehouse](https://github.com/b0deweb/Sql-Data-Warehouse).
+1. **Déployer la base de données** (si ce n'est pas déjà fait) en suivant les instructions du repository [Sql-Data-Warehouse](https://github.com/BadrM0urafiq/Sql-Data-Warehouse).
 2. **Cloner ce repository** *(adapte l'URL si le nom exact sur GitHub diffère)* :
    ```bash
-   git clone [https://github.com/b0deweb/Data_analytics_sql.git](https://github.com/b0deweb/Data_analytics_sql.git)
+   git clone [https://github.com/b0deweb/Data_analytics_sql.git](https://github.com/BadrM0urafiq/Data_analytics_sql.git)
    ```
 3. **Démarrer SQL Server** dans un conteneur **Docker** et ouvrir le projet dans **VS Code** (connecté à ton instance via l'extension SQL Server / MSSQL).
 4. **Exécuter les scripts** dans `Scripts/` selon la progression recommandée :
@@ -125,7 +125,7 @@ Curieux et orienté impact métier, j'aime transformer des données brutes en in
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/badr-mourafiq)
 [![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://beneficial-arrow-dca.notion.site/Data-Warehouse-Project-439a8471ecb98080a23fe061d4303332?source=copy_link)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/b0deweb)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BadrM0urafiq)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mourafiqbadr@gmail.com)
 
 ---
